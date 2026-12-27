@@ -1,0 +1,33 @@
+{
+ "n": 5679,
+ "name": "Fall Prevention for Elders Curator",
+ "function": "fall prevention for elders curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#8be9fd",
+ "layout": "shield",
+ "port": 56790,
+ "defaults": [
+  40.0,
+  10.0,
+  2.0,
+  6.0
+ ],
+ "result": [
+  30.0,
+  5.0,
+  22.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (fall prevention steps)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M24 96 h24 V72 h24 V48 h24 V24\" fill=\"none\" stroke=\"#8be9fd\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M24 78 h72\" stroke=\"#8be9fd\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"88\" cy=\"14\" r=\"6\" fill=\"#8be9fd\"/></svg>"
+}
